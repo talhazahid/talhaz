@@ -34,8 +34,11 @@ Vibe coding is my favorite way to build. I love exploring different LLM models a
 - [Speed Testing](https://speedtesting.dev/)  
   Measure speed, jitter, and packet loss accurately. Also check DNS propagation, detect NAT type, and see your IP instantly.
 
-- [ImageLab](https://imagelab.dev/)  
-  Free AI tools to upscale images, remove backgrounds, compress files, and convert formats like PNG, JPG, and WebP.
+- [AOE Scout](https://aoescout.com/)  
+  Scout opponents, explore player stats, and compare units across Age of Empires II, III, and IV.
+
+- [Owl Invoices](https://owlinvoices.com/)  
+  Create professional invoices, download PDFs, and manage clients and billing in one simple dashboard.
 
 - [TaqwaPath](https://taqwapath.com/)  
   A clean Islamic app experience for daily faith needs, including Quran, prayer utilities, and useful reminders in one place.
@@ -65,11 +68,8 @@ Vibe coding is my favorite way to build. I love exploring different LLM models a
 
 ### Tech Stack I Love
 
-![VueJS](https://img.shields.io/badge/VUEJS-42b883?style=for-the-badge&logo=vuedotjs&logoColor=white)
+
 ![Astro](https://img.shields.io/badge/ASTRO-1b1f23?style=for-the-badge&logo=astro&logoColor=white)
 ![WordPress](https://img.shields.io/badge/WORDPRESS-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
 
-### GitHub Stats
 
-![Talha's GitHub stats](https://github-readme-stats-sigma-five.vercel.app/api?username=talhazahid&show_icons=true&hide_border=true&cache_seconds=1800)
-![Top Langs](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=talhazahid&layout=compact&hide_border=true&cache_seconds=1800)
