@@ -28,11 +28,6 @@ Vibe coding is my favorite way to build. I love exploring different LLM models a
 
 ### Websites
 
-- [MP3 Audio Converter](https://mp3audioconverter.com/)  
-  Convert any audio to MP3 fast. Supports 10+ formats and extracts audio from videos like MP4, MOV, AVI instantly.
-
-- [Speed Testing](https://speedtesting.dev/)  
-  Measure speed, jitter, and packet loss accurately. Also check DNS propagation, detect NAT type, and see your IP instantly.
 
 - [AOE Scout](https://aoescout.com/)  
   Scout opponents, explore player stats, and compare units across Age of Empires II, III, and IV.
@@ -40,14 +35,18 @@ Vibe coding is my favorite way to build. I love exploring different LLM models a
 - [Owl Invoices](https://owlinvoices.com/)  
   Create professional invoices, download PDFs, and manage clients and billing in one simple dashboard.
 
-- [TaqwaPath](https://taqwapath.com/)  
-  A clean Islamic app experience for daily faith needs, including Quran, prayer utilities, and useful reminders in one place.
-
 - [WhatTime](https://whattime.dev/)  
   Instantly check current time across cities and time zones for quick planning, remote work, and scheduling.
 
 - [Owl Insight](https://owlinsight.dev/)  
-  Clean Google Analytics dashboard to view all your Sites and Apps in one place with simplified insights,.
+  Clean Google Analytics dashboard to view all your Sites and Apps in one place with simplified insights,
+
+  - [MP3 Audio Converter](https://mp3audioconverter.com/)  
+  Convert any audio to MP3 fast. Supports 10+ formats and extracts audio from videos like MP4, MOV, AVI instantly.
+
+- [Speed Testing](https://speedtesting.dev/)  
+  Measure speed, jitter, and packet loss accurately. Also check DNS propagation, detect NAT type, and see your IP instantly.
+  
 
 ### Figma Plugins
 
@@ -60,11 +59,8 @@ Vibe coding is my favorite way to build. I love exploring different LLM models a
 - [8k+ Icons, Photos, Vectors and Illustrations](https://www.figma.com/community/plugin/1573187842069970140/8k-icons-photos-vectors-and-illustrations-in-one-creative-hub)  
   All-in-one asset browser for Figma.
 
-- [Real Content AI & Dummy Text Lorem Ipsum](https://www.figma.com/community/plugin/1584805160789203378/real-content-ai-dummy-text-lorem-ipsum)  
-  Generate realistic AI content or classic lorem ipsum directly in Figma.
 
-- [Photo Editor – BG Remove – FREE](https://www.figma.com/community/plugin/1575468523465089787/photo-editor-bg-remove-free)  
-  Design faster and remove backgrounds without leaving Figma.
+
 
 ### Tech Stack I Love
 
