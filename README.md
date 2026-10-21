@@ -41,7 +41,7 @@ Vibe coding is my favorite way to build. I love exploring different LLM models a
 - [Owl Insight](https://owlinsight.dev/)  
   Clean Google Analytics dashboard to view all your Sites and Apps in one place with simplified insights,
 
-  - [MP3 Audio Converter](https://mp3audioconverter.com/)  
+- [MP3 Audio Converter](https://mp3audioconverter.com/)  
   Convert any audio to MP3 fast. Supports 10+ formats and extracts audio from videos like MP4, MOV, AVI instantly.
 
 - [Speed Testing](https://speedtesting.dev/)  
